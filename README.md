@@ -2,7 +2,6 @@
 
 Zgjidhje për sfidën [SpOC 3: Torso Decompositions](https://optimise.esa.int/challenge/spoc-3-torso-decompositions/About)
 të Advanced Concepts Team (ESA). Raporti i plotë: [RAPORTI.md](RAPORTI.md).
-Shpjegimi i kodit: [KODI.md](KODI.md).
 
 ## Rezultatet finale (të verifikuara me vlerësuesin e pavarur)
 
