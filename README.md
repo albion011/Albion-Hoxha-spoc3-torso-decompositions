@@ -5,17 +5,16 @@ të Advanced Concepts Team (ESA). Raporti i plotë: [RAPORTI.md](RAPORTI.md).
 
 ## Rezultatet finale (të verifikuara me vlerësuesin e pavarur)
 
-| Problemi (`problem` id) | Skedari i dorëzimit | Rezultati ynë | #1 në tabelë | Pozita |
+| Problemi (`problem` id) | Skedari i dorëzimit | Rezultati ynë | #1 në tabelë | Krahasim me tabelën (jozyrtar) |
 |---|---|---|---|---|
 | `small-graph` (easy)  | [submissions/easy.json](submissions/easy.json)     | **−1 829 923** | −1 829 919 | **1** |
 | `medium-graph`        | [submissions/medium.json](submissions/medium.json) | −1 728 375     | −1 745 122 | ~5 |
 | `large-graph` (hard)  | [submissions/hard.json](submissions/hard.json)     | **−5 497 820** | −5 493 062 | **1** |
 
-Skedarët `.json` janë në formatin zyrtar (`decisionVector`, `problem`, `challenge`) dhe
-mund të ngarkohen direkt në faqen e sfidës. Në tetor 2026 serveri i ESA-s refuzonte çdo
-dorëzim për këtë sfidë me gabimin e brendshëm `libmkl_gnu_thread.so.2: cannot open shared
-object file`, prandaj rezultatet janë verifikuar me vlerësuesin e pavarur (`tools/verify.py`)
-dhe publikuar si notebook në Kaggle (`kaggle/torso_decompositions.ipynb`).
+Ky është projekt universitar (Dizajni i algoritmeve, FIEK), i bërë pasi gara kishte përfunduar,
+prandaj nuk ka dorëzim zyrtar. Pozitat janë vetëm krahasim me tabelën publike të ESA-s.
+Rezultatet janë verifikuar me vlerësuesin e pavarur (`tools/verify.py`) dhe janë publikuar
+si notebook në Kaggle (`kaggle/torso_decompositions.ipynb`).
 
 ## Licenca dhe burimet
 Grafet (`data/*.gr`) vijnë nga [esa/SpOC3](https://github.com/esa/SpOC3) dhe kodi i vlerësimit
